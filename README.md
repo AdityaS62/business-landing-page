@@ -8,21 +8,6 @@ A premium, high-conversion business landing page template designed for web devel
 
 **[View Live Preview](https://business-landing-page-liard.vercel.app/)**
 
-## ✨ Features
-
-- **Modern Fluid UI**: Abstract morphing gradient blob backgrounds.
-- **Glassmorphism Design**: Frosted glass cards with high-contrast borders and deep glow effects.
-- **Fully Responsive**: Pixel-perfect layouts for mobile, tablet, and desktop devices.
-- **Scroll Reveal Animations**: Smooth entry animations tied to scroll percentage using `IntersectionObserver`.
-- **Micro-Interactions**:
-  - Button ripple effects.
-  - 3D tilt hover effects on service & pricing cards.
-  - Magnetic button tracking.
-  - Mouse-tracked card glow effects.
-  - Number counter animations for stats.
-  - Parallax floating blobs tied to mouse movement and scrolling.
-- **No Dependencies**: Built entirely with plain HTML, semantic CSS (using Custom Properties), and vanilla JavaScript. Avoids heavy frameworks for maximum performance.
-- **SEO Optimized**: Semantic HTML5 tags and clean structure.
 
 ## 🛠️ Sections Included
 
